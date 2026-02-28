@@ -13,38 +13,38 @@ registrationForm.addEventListener('submit', function(event) {
     // Prevent page reload 
     event.preventDefault();
     
-    // Clear previous error message [cite: 118]
+    // Clear previous error message 
     errorMessage.textContent = "";
 
-    // Task 2: Required Name Validation [cite: 97-101]
+    // Task 2: Required Name Validation  
     if (userName.value.trim() === "") {
         const msg = "Name is required";
-        errorMessage.textContent = msg; // Task 5 [cite: 117]
-        alert(msg); // Task 2 [cite: 98]
+        errorMessage.textContent = msg;  
+        alert(msg);  
         return;
     }
 
-    // Task 3: Email Validation (Check for "@") [cite: 105-108]
+    // Task 3: Email Validation (Check for "@")  
     if (!userEmail.value.includes("@")) {
         const msg = "Invalid Email";
-        errorMessage.textContent = msg; // Task 5 [cite: 117]
+        errorMessage.textContent = msg;  
         alert(msg); // Task 3 [cite: 106]
         return;
     }
 
-    // Task 4: Password Length Check [cite: 111-114]
+    // Task 4: Password Length Check  
     if (userPassword.value.length < 6) {
         const msg = "Password must be at least 6 characters";
         errorMessage.textContent = msg; // Task 5 [cite: 117]
-        alert(msg); // Task 4 [cite: 113]
+        alert(msg); // Task 4  
         return;
     }
 
-    // If all validations pass [cite: 94, 101, 108]
+    // If all validations pass  
     alert("Form Submitted Successfully");
 });
 
-// Task 6: Reset Form Logic [cite: 120-123]
+// Task 6: Reset Form Logic  
 resetBtn.addEventListener('click', function() {
     registrationForm.reset(); // Clears all input fields
     errorMessage.textContent = ""; // Clears error messages
